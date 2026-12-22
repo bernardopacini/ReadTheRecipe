@@ -24,8 +24,10 @@ Steps
 
 #. Preheat oven to 350.
 #. Grease an 8 inch square pan and optionally line with parchment.
-#. Melt the chocolate and butter in a saucepan over low heat. Remove from the heat.
-#. Beat the eggs with the sugar until the sugar is mostly dissolved. Add to the chocolate mixture.
+#. Melt the chocolate and butter in a saucepan over low heat.
+   Remove from the heat.
+#. Beat the eggs with the sugar until the sugar is mostly dissolved.
+   Add to the chocolate mixture.
 #. Combine remaining ingredients and mix well. 
 #. Pour the batter into the prepared pan and smooth the top.
 #. Bake until a toothpick inserted in the center comes out almost, but not quite, clean, about 25 minutes.

@@ -21,8 +21,8 @@ Meat
    :caption: Pork
    :maxdepth: 1
 
-   bakedRibs
    bakedPorkChop
+   bakedRibs
    bakedSausage
    garlicPorkBites
    honeyMustardPorkTenderloin

@@ -33,6 +33,19 @@ You can build the cookbook locally by installing [Sphinx](https://pypi.org/proje
 We will make the recipe and taste test it before merging it into the cookbook.
 Thanks in advance for any contributions!
 
+### Converting a recipe with an AI agent
+
+If you have a recipe as a photo, a PDF, or a note, an AI agent can convert it to our format for you.
+Clone the repository, open it in any AI agent that can read and edit files, attach your recipe (or give the path to it), and ask:
+
+> Read `.agents/skills/format-recipe/SKILL.md` and follow it to add this recipe to the cookbook.
+
+The agent will ask about anything missing or unclear, write the recipe, and add it to the right category.
+Some tools find the skill on their own, in which case asking to "add this recipe to the cookbook" is enough.
+You do not need Python or Sphinx for this.
+Photos and scanned PDFs need a model that can read images.
+Please check the result against your original before submitting it.
+
 :cook: Kitchen Staff
 --------------------
 
