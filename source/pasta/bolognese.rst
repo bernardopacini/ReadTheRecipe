@@ -10,7 +10,6 @@ It is great to prepare in advance and then heat up later.
 * Number of servings: 6-8
 * Cook time: 2 hours
 
-
 Ingredients
 -----------
 * 1 lb 85/15 ground beef
@@ -30,28 +29,25 @@ Ingredients
 * Salt and pepper
 * Spices of choice: Oregano, nutmeg, smoked paprika, or whatever you like...
 
-
 Steps
 -----
 
-1. Preheat a big pot with a heavy bottom on medium heat for 2 minutes.
-2. Add oil and diced onions.
+#. Preheat a big pot with a heavy bottom on medium heat for 2 minutes.
+#. Add oil and diced onions.
    Stir to coat with oil and salt onions.
    Cook until they are about to turn translucent.
-3. Add diced carrots and celery.
+#. Add diced carrots and celery.
    Cook for another 2 minutes while stirring frequently.
-4. Add meat and break it up as it browns.
+#. Add meat and break it up as it browns.
    Add some salt and pepper.
-5. While meat is browning, use a blender to blend whole tomatoes.
+#. While meat is browning, use a blender to blend whole tomatoes.
    This will speed up the cooking process and make the sauce very fruity. 
-6. When the meat loses its red, raw color, add milk and simmer for a few minutes.
+#. When the meat loses its red, raw color, add milk and simmer for a few minutes.
    This is a great time to add any spices.
-7. Add wine and let alcohol simmer away.
+#. Add wine and let alcohol simmer away.
    Then add blended tomatoes and coat all ingredients evenly. 
-8. Turn the heat down to medium-low and let simmer for at least 1 hr or until veggies are smooth.
+#. Turn the heat down to medium-low and let simmer for at least 1 hr or until veggies are smooth.
    Stir occasionally.
-
-Enjoy!
 
 Notes
 -----
