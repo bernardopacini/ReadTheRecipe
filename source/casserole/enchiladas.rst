@@ -25,7 +25,8 @@ Steps
 #. Brown turkey in a large skillet.
 #. Add diced onion and green pepper, cook until onion is translucent.
 #. *(Optional)* Add black beans.
-#. Fill tortilla, roll, and place in large baking dish. Repeat until all meat is used.
+#. Fill tortilla, roll, and place in large baking dish.
+   Repeat until all meat is used.
 #. Cover filled tortillas in enchilada sauce.
 #. Coat with shredded cheese.
 #. Bake for 30 minutes.

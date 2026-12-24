@@ -31,7 +31,8 @@ Steps
 #. Stir until combined (a few lumps are OK).
 #. Grease a 9-inch casserole dish.
 #. Pour batter evenly into dish.
-#. Spoon strawberries evenly on top of batter. Do NOT stir.
+#. Spoon strawberries evenly on top of batter.
+   Do NOT stir.
 #. Bake for 35-40 minutes or until golden.
 #. Serve warm or cold.
 

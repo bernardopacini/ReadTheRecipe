@@ -33,14 +33,20 @@ Steps
 -----
 
 #. Preheat oven to 350.
-#. Prepare the crust. Crush graham crackers or wafers and mix with melted butter and sugar.
+#. Prepare the crust.
+   Crush graham crackers or wafers and mix with melted butter and sugar.
 #. Press crust into the bottom and sides of an 8 inch pan and press down with fingers.
-#. Prepare the topping. Mix sugar and softened cream cheese together until fully incorporated. Add eggs and vanilla and mix well.
+#. Prepare the topping.
+   Mix sugar and softened cream cheese together until fully incorporated.
+   Add eggs and vanilla and mix well.
 #. Pour filling into crust and spread out. 
-#. Bake for 20 min. Let cool.
-#. While the cheesecake bakes, prepare the topping. Mix sour cream, sugar, and vanilla.
+#. Bake for 20 min.
+   Let cool.
+#. While the cheesecake bakes, prepare the topping.
+   Mix sour cream, sugar, and vanilla.
 #. After the cheesecake has cooled, spread the topping starting at the edges.
-#. Bake another 10 minutes. Let cool.
+#. Bake another 10 minutes.
+   Let cool.
 
 Notes
 -----

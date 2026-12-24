@@ -27,7 +27,8 @@ Steps
 #. In a skillet, cook diced onion and celery until the onion is translucent.
 #. Add frozen peas.
 #. Combine the mayonnaise, milk, and cream of mushroom soup.
-#. Stir the onions, sauce, and tuna in with the pasta. Place in a casserole dish.
+#. Stir the onions, sauce, and tuna in with the pasta.
+   Place in a casserole dish.
 #. Place in oven and bake for 20-30 minutes.
 #. Serve immediately.
 

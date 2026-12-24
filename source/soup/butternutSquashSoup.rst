@@ -28,9 +28,19 @@ Ingredients
 Steps
 -----
 
-#. In a large pot, heat the oil over medium heater. Add the onion and cook until soft and translucent, about 8 minutes. Add the garlic and a pinch of salt and cook for another 2 minutes. Add the squash, sweet potato, cinnamon, cumin, coriander, 2.5 tsp salt (if using table salt instead of kosher, use much less, probably 1/4 to 1/2 the amount), and 1/4 tsp pepper. Stir to combine and cook, stirring occasionally, until fragrant, about 5 minutes.
-#. Add 3.5 cups water, turn the heat up to high, and bring to a boil. Reduce the heat to medium-low and add the saffron, if using. Stir to combine, cover, and simmer until the squash and sweet potatoes are soft and cooked through, about 25 minutes. Taste the broth for seasoning.
-#. Blend the soup in a blender (or use a hand blender in the pot) until smooth. Give a taste. If you like, drizzle with the tiniest bit of maple syrup and/or orange blossom water, and blitz again to combine. Serve and brighten up each bowl with a sprinkling of sumac.
+#. In a large pot, heat the oil over medium heater.
+   Add the onion and cook until soft and translucent, about 8 minutes.
+   Add the garlic and a pinch of salt and cook for another 2 minutes.
+   Add the squash, sweet potato, cinnamon, cumin, coriander, 2.5 tsp salt (if using table salt instead of kosher, use much less, probably 1/4 to 1/2 the amount), and 1/4 tsp pepper.
+   Stir to combine and cook, stirring occasionally, until fragrant, about 5 minutes.
+#. Add 3.5 cups water, turn the heat up to high, and bring to a boil.
+   Reduce the heat to medium-low and add the saffron, if using.
+   Stir to combine, cover, and simmer until the squash and sweet potatoes are soft and cooked through, about 25 minutes.
+   Taste the broth for seasoning.
+#. Blend the soup in a blender (or use a hand blender in the pot) until smooth.
+   Give a taste.
+   If you like, drizzle with the tiniest bit of maple syrup and/or orange blossom water, and blitz again to combine.
+   Serve and brighten up each bowl with a sprinkling of sumac.
 
 Notes
 -----
