@@ -18,9 +18,9 @@ Ingredients
 * 4 garlic cloves, minced
 * 1 1/2 teaspoons garam masala (or substitute curry powder)
 * 1 teaspoon ground cumin
-* 2 15 ounce cans chickpeas, rinsed
-* 1 13.5 ounce can coconut milk (if using reduced fat coconut milk, don't add the water below)
-* 1 13.5 ounce can pumpkin
+* 2 15 oz cans chickpeas, rinsed
+* 1 13.5 oz can coconut milk (if using reduced fat coconut milk, don't add the water below)
+* 1 13.5 oz can pumpkin
 * 1/2 cup water
 * 1 teaspoon salt
 * 3/4 cup chopped cilantro
@@ -33,7 +33,7 @@ Steps
 
 #. Heat oil over medium-high heat. Stir in the onion and bell pepper. Let cook until the onion is golden around the edges (about 8-10 minutes).
 #. Add ginger and garlic. Cook until fragrant, stirring regularly (about 2 minutes).
-#. Stir in the garam masala (or curry powder), and cumin. Cook for another 30 seconds.
+#. Stir in the garam masala (or curry powder) and cumin. Cook for another 30 seconds.
 #. Stir in the chickpeas, pumpkin, coconut milk, and water (if using full fat coconut milk).
 #. Add salt and bring to a simmer. Let simmer for 10-15 minutes, stirring occasionally.
 #. Add the lime juice and cilantro.
